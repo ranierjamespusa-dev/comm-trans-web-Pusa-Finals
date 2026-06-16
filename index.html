@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Community Transit Connect</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="navbar">
+        <div class="logo">
+          <div class="logo-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <h2>Community Transit Connect</h2>
+        </div>
+
+        <nav>
+          <a href="#map">Live Map</a>
+          <a href="#route">Route Planner</a>
+          <a href="#faq">Report an Issue</a>
+          <a href="#smart">Pages</a>
+          <a href="#contact">Support</a>
+        </nav>
+      </header>
+
+      <section class="hero" id="map">
+        <div class="hero-text">
+          <h1>Navigate Your Commute</h1>
+
+          <h3>Real-time Transit Tracking</h3>
+
+          <button onclick="showMessage('Opening transit features...')">
+            Discover More Features
+          </button>
+        </div>
+
+        <img
+          src="https://i.pinimg.com/1200x/29/8e/5f/298e5fd660db2b3e7620488410cab77b.jpg"
+        />
+      </section>
+
+      <section class="community">
+        <h2>Join Our Community of Commuters</h2>
+
+        <div class="brands">
+          <span>Visa</span>
+          <span>GPay</span>
+          <span>APay</span>
+          <span>PayPal</span>
+          <span>Stripe</span>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="content">
+          <h2>Join the Transit Revolution Today!</h2>
+
+          <p>
+            Stay updated on your daily commute with real-time tracking, route
+            planning and community reports.
+          </p>
+
+          <button onclick="showMessage('More features loaded!')">
+            Discover More Features
+          </button>
+
+          <button
+            class="primary"
+            onclick="showMessage('Welcome to Community Transit Connect!')"
+          >
+            Get Started Now
+          </button>
+        </div>
+
+        <img
+          src="https://i.pinimg.com/736x/c3/b3/25/c3b32547496b01a932c17e864cc56e50.jpg"
+        />
+      </section>
+
+      <section class="smart" id="smart">
+        <img
+          src="https://i.pinimg.com/736x/28/54/ad/2854ad4aa241f1a4589c1cc946c8a8ad.jpg"
+        />
+
+        <div>
+          <h1>Smart Transit Solutions</h1>
+
+          <p>Experience the future of commuting with enhanced features.</p>
+
+          <button onclick="showMessage('Smart route activated!')">
+            Join Us Today
+          </button>
+        </div>
+      </section>
+
+      <section class="notification">
+        <h1>Receive real-time notifications about your transit options.</h1>
+
+        <p>Get updates on bus arrivals, delays and service changes.</p>
+
+        <button onclick="showMessage('Notifications enabled!')">
+          Stay Informed Instantly
+        </button>
+      </section>
+
+      <section class="route" id="route">
+        <div class="route-text">
+          <h1>Route Planning</h1>
+
+          <p>Navigate efficiently with smart route suggestions.</p>
+
+          <button onclick="showMessage('Route planner opened!')">
+            Plan Route
+          </button>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div
+          class="faq-box"
+          onclick="
+            showMessage(
+              'Community Transit Connect helps commuters track routes.',
+            )
+          "
+        >
+          <h3>What is Community Transit Connect?</h3>
+        </div>
+
+        <div
+          class="faq-box"
+          onclick="
+            showMessage('You can learn about routes and transit updates.')
+          "
+        >
+          <h3>What can I learn?</h3>
+        </div>
+
+        <div
+          class="faq-box"
+          onclick="showMessage('Download features are available soon.')"
+        >
+          <h3>How can I download products again?</h3>
+        </div>
+      </section>
+
+      <footer id="contact">
+        <h1>Get in Touch</h1>
+
+        <p>Community Transit Connect Headquarters</p>
+
+        <button onclick="showMessage('About us opened!')">
+          Learn More About Us
+        </button>
+
+        <button class="primary" onclick="showMessage('Journey started!')">
+          Start Your Journey Today
+        </button>
+      </footer>
+    </div>
+
+    <script>
+      function showMessage(message) {
+        alert(message);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: white;
+  overflow-x: hidden;
+}
+
+.page {
+  width: 1200px;
+  max-width: 100%;
+  margin: auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 25px 40px;
+
+  background: #f7dddd;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+html{
+    scroll-behavior:smooth;
+}
+.logo-icon {
+  width: 40px;
+  height: 40px;
+
+  background: #2463eb;
+
+  border-radius: 50%;
+
+  padding: 10px;
+}
+
+.logo-icon span {
+  display: block;
+
+  height: 5px;
+
+  background: white;
+
+  margin: 5px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+
+  background: #f7dddd;
+}
+
+.hero-text {
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+button {
+  padding: 14px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  margin-top: 15px;
+}
+
+.primary {
+  background: #2463eb;
+  color: white;
+}
+
+.community {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.brands {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+
+  flex-wrap: wrap;
+}
+
+.brands span {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.cta {
+  display: flex;
+  gap: 40px;
+
+  padding: 60px;
+
+  align-items: center;
+}
+
+.cta img {
+  width: 45%;
+  border-radius: 20px;
+}
+
+.smart {
+  display: flex;
+
+  align-items: center;
+}
+
+.smart img {
+  width: 50%;
+}
+
+.smart div {
+  padding: 50px;
+}
+
+.notification {
+  padding: 80px 30px;
+
+  text-align: center;
+}
+
+.notification h1 {
+  font-size: 55px;
+}
+
+.route {
+  background: #0373b1;
+
+  color: white;
+
+  padding: 100px 30px;
+
+  text-align: center;
+}
+
+.route h1 {
+  font-size: 70px;
+}
+
+.faq {
+  padding: 60px 30px;
+}
+
+.faq-box {
+  background: #eee;
+
+  padding: 25px;
+
+  margin-top: 15px;
+
+  border-radius: 15px;
+
+  cursor: pointer;
+}
+
+footer {
+  background: #111;
+
+  color: white;
+
+  padding: 70px 30px;
+
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .navbar,
+  .cta,
+  .smart {
+    flex-direction: column;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero img {
+    height: 300px;
+  }
+
+  .cta img,
+  .smart img {
+    width: 100%;
+  }
+
+  .smart div {
+    text-align: center;
+  }
+
+  .notification h1 {
+    font-size: 32px;
+  }
+
+  .route h1 {
+    font-size: 40px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    flex-direction: column;
+  }
+
+  .hero-text {
+    padding: 40px 15px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .notification h1 {
+    font-size: 25px;
+  }
+}
